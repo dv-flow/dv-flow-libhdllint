@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dv-flow-libhdllint"
-version = "0.0.1"
+version = "0.1.0"
 requires-python = ">=3.8"
 dependencies = [
     # Unpinned deliberately: consumers track dv-flow-mgr tip, and this library
     # is only ever installed alongside it.
-    "dv-flow-mgr",
+    "dv-flow-mgr>=1.21.0",
     # Waiver and baseline files are YAML/JSON; the YAML half needs this.
     "pyyaml",
 ]

@@ -24,6 +24,6 @@
 # so the spacing here is load-bearing: `VERSION = "..."` with spaces around the
 # `=` does not match that pattern, and sed does not fail on a pattern that
 # matches nothing. A build would then be green and stamp nothing.
-VERSION="0.0.1"
+VERSION="0.1.0"
 SUFFIX=""
 __version__ = "%s%s" % (VERSION, SUFFIX)
